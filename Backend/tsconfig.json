@@ -20,7 +20,7 @@
     "isolatedModules": true,
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
-    "esModuleInterop": true,
+   
 
     "sourceMap": true,
     "noEmitOnError": true,
