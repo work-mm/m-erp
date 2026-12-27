@@ -1,0 +1,57 @@
+# ==========================================
+# Martini ERP - Git Ignore
+# ==========================================
+
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Backend Build
+dist/
+build/
+
+# Next.js Build
+.next/
+out/
+next-env.d.ts
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Testing
+coverage/
+
+# Temporary Files
+tmp/
+temp/
+.cache/
+
+# Operating System
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+.idea/
+
+# Local Uploads
+uploads/
+
+# Private Keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Database Backups
+*.dump
+*.backup
