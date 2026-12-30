@@ -13,9 +13,11 @@
   "type": "module",
   "devDependencies": {
     "@types/node": "24.19.5",
+    "prisma": "6.19.3",
     "typescript": "5.9.3"
   },
   "dependencies": {
+    "@prisma/client": "6.19.3",
     "dotenv": "17.4.2",
     "zod": "4.6.7"
   }
